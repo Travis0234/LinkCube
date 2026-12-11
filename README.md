@@ -1,6 +1,6 @@
 # 🌐 LinkCube 绿叶 - 二线IEPL专线机场
 
-> **更新月日：1205**
+> **更新月日：1211**
 
 **[ 👉 点击此处：前往 LinkCube 官方注册地址](https://dub.sh/hp7lZnJ)**
 
