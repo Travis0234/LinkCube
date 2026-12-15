@@ -20,7 +20,7 @@
 * **官网：** [LinkCube](https://linkcube.org/aff.php?aff=2542)
 * **我的邀请码：** [https://dub.sh/hp7lZnJ](https://dub.sh/hp7lZnJ)
 * **行业地位：** 老牌 IEPL 专线机场，**2021 年**开业，机场主在海外。线路不错，**流媒体解锁稳定**。带宽给的很足，速度延迟都很不错。
-* **博客评测：** [[二线] LinkCube 绿叶 专线机场](https://travisblog.qzz.io/article/linkcube-review)
+* 🎁 最新优惠码与测速见博客评测：[[二线] LinkCube 绿叶 专线机场](https://travisblog.qzz.io/article/linkcube-review)
 
 ---
 
@@ -42,7 +42,9 @@
 ### 📊 性能实测与分析
 #### 1. 晚高峰测速表现
 
-![测速实测](https://www.duyaoss.com/uploaded/20260214_69908735ed1b8.jpg)
+![测速实测](https://www.duyaoss.com/uploaded/20261108_6af0752d2f9cd.jpg)
+
+测速图来源：毒药（2026.11.07 晚测速，联通）
 
 #### 2. 流媒体解锁报告
 
