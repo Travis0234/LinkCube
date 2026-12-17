@@ -42,19 +42,13 @@
 ### 📊 性能实测与分析
 #### 1. 晚高峰测速表现
 
-![测速实测](https://www.duyaoss.com/uploaded/20261108_6af0752d2f9cd.jpg)
+![测速实测](images/linkcube-speed.jpg)
 
 测速图来源：毒药（2026.11.07 晚测速，联通）
 
-#### 2. 流媒体解锁报告
+#### 2. 节点链路分析
 
-流媒体可**稳定解锁** Disney、HBO MAX、Netflix 等**几乎所有主流流媒体资源**。包含台湾、日本、美国等地优质家宽落地资源，稳定性还不错（DuyaoSS）。
-
-#### 3. 节点链路分析
-
-![节点分析](https://www.duyaoss.com/uploaded/20260421_69e7808566a6c.png)
-
-注：特殊时期，后端测得不准，参考参考落地得了。
+![节点分析](images/linkcube-node.jpg)
 
 ---
 
