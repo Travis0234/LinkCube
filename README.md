@@ -10,9 +10,9 @@
 
 ### 📖 品牌介绍
 * **官方名称：** LinkCube（绿叶，以前也叫便利店）
-* **官网：** [官网](https://linkcube.org/aff.php?aff=2542)
-* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/linkcube)
-* **备用链接：** [备用链接](https://dub.sh/hp7lZnJ)
+* **官网：** [LinkCube - Register](https://linkcube.org/aff.php?aff=2542)
+* **邀请码：** [使用邀请码注册LinkCube机场](https://go.travisbreaker34.dpdns.org/linkcube)
+* **备用链接：** [dub.sh/hp7lZnJ](https://dub.sh/hp7lZnJ)
 * **行业地位：** 老牌 IEPL 专线机场，**2021 年**开业，机场主在海外。线路不错，**流媒体解锁稳定**。带宽给的很足，速度延迟都很不错。
 * 🎁 最新优惠码与测速见博客评测：[[二线] LinkCube 绿叶 专线机场](https://travisblog.qzz.io/article/linkcube-review)
 
