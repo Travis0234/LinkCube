@@ -2,7 +2,7 @@
 
 > **更新月日：1219**
 
-**[ 👉 点击此处：前往 LinkCube 官方注册地址](https://dub.sh/hp7lZnJ)**
+**[ 👉 点击此处：前往 LinkCube 官方注册地址](https://go.travisbreaker34.dpdns.org/linkcube)**
 
 ### 📝 我的博客
 
@@ -11,8 +11,8 @@
 ### 📖 品牌介绍
 * **官方名称：** LinkCube（绿叶，以前也叫便利店）
 * **官网：** [官网](https://linkcube.org/aff.php?aff=2542)
-* **邀请码：** [https://dub.sh/hp7lZnJ](https://dub.sh/hp7lZnJ)
-* **备用链接：** [备用链接](https://go.travisbreaker34.dpdns.org/linkcube)
+* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/linkcube)
+* **备用链接：** [备用链接](https://dub.sh/hp7lZnJ)
 * **行业地位：** 老牌 IEPL 专线机场，**2021 年**开业，机场主在海外。线路不错，**流媒体解锁稳定**。带宽给的很足，速度延迟都很不错。
 * 🎁 最新优惠码与测速见博客评测：[[二线] LinkCube 绿叶 专线机场](https://travisblog.qzz.io/article/linkcube-review)
 
@@ -49,7 +49,7 @@
 ---
 
 ### 🚀 快速开始
-1. **[点击这里注册 LinkCube 账号](https://dub.sh/hp7lZnJ)**
+1. **[点击这里注册 LinkCube 账号](https://go.travisbreaker34.dpdns.org/linkcube)**
 2. 根据您的设备下载对应客户端（Trojan / Clash / Surge 等）。
 3. 导入订阅链接，享受极致专线体验！
 
