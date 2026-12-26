@@ -1,6 +1,6 @@
 # 🌐 LinkCube 绿叶 - 二线IEPL专线机场
 
-> **更新月日：1219**
+> **更新月日：1226**
 
 **[ 👉 点击此处：前往 LinkCube 官方注册地址](https://go.travisbreaker34.dpdns.org/linkcube)**
 
